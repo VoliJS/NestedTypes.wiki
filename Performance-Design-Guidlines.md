@@ -1,0 +1,7 @@
+- Model.attributes and __attributes must be an object. Avoid operations and approaches deoptimizing it to hash.
+- Don't write to function arguments, avoid passing 'arguments' through.   
+- Avoid exceptions
+- Avoid polymorphic functions and calls, if it's not absolutely necessary. Both, ad-hoc and parametric.
+- Use duplicated specialized functions for hot spots.
+- Use loop unrolling with compilation to Function for hot spots.
+- Avoid long functions
