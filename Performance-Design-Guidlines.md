@@ -3,7 +3,7 @@
   - all known elements must be initialized in constructor in the same order.
   - always use dedicated constructors for copy and creation.
 - Avoid generic functions, rely on attribute and model type information whenever possible.
-- Don't write to function arguments, avoid passing 'arguments' through.   
+- Don't write to function arguments, avoid passing 'arguments' through. Avoid using arguments in hot spots, prefer specialized functions.
 - Avoid exceptions
 - Avoid polymorphic functions and calls, if it's not absolutely necessary. Both, ad-hoc and parametric.
 - Use duplicated specialized functions for hot spots.
